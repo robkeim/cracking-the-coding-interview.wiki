@@ -5,11 +5,11 @@ These are my solutions to the Cracking the Coding Interview 6th edition by Gayle
 ## Chapter List
 
 ### Data Structures
-Chapter 1: Arrays and Strings
+[Chapter 1](#chapter-1---arrays-and-strings): Arrays and Strings
 
-Chapter 2: Linked Lists
+[Chapter 2](#chapter-2---linked-lists): Linked Lists
 
-Chapter 3: Stacks and Queues
+[Chapter 3](#chapter-3---stacks-and-queues): Stacks and Queues
 
 Chapter 4: Trees and Graphs
 
