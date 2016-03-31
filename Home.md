@@ -7,9 +7,9 @@ These are my solutions to the Cracking the Coding Interview 6th edition by Gayle
 ### Data Structures
 [Chapter 1](Chapter-1): Arrays and Strings
 
-[Chapter 2](#Chapter-2): Linked Lists
+[Chapter 2](Chapter-2): Linked Lists
 
-[Chapter 3](#Chapter-3): Stacks and Queues
+[Chapter 3](Chapter-3): Stacks and Queues
 
 Chapter 4: Trees and Graphs
 
